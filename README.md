@@ -1,10 +1,37 @@
-# Agent Skills
+# Agent Skills · Ajan Becerileri
 
-A collection of reusable instructions for coding assistants. Each skill lives in its own folder with a `SKILL.md` file. The instructions are written in Turkish.
+[Türkçe](#türkçe) · [English](#english)
 
-| Skill | What it does |
+## Türkçe
+
+Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabilen altı beceri. Her becerinin Türkçe ve İngilizce sürümü var.
+
+| Beceri | Ne zaman kullanılır? |
 | --- | --- |
-| [Değişiklik inceleme](skills/degisiklik-inceleme/SKILL.md) | Reviews a code diff for concrete failures, regressions, and gaps in verification. |
-| [Codex orkestrasyonu](skills/codex-orkestrasyon/SKILL.md) | Defines how to scope work for coding agents, coordinate edits, and verify the combined result. |
+| [Kurulumu doğrula](skills/kurulum-dogrula/SKILL.md) | Bir projenin README yönergelerini temiz bir ortamda izleyip ilk kullanımın gerçekten çalıştığını görmek için. |
+| [Hata raporu hazırla](skills/hata-raporu-hazirla/SKILL.md) | Dağınık notları ve hata çıktılarını, bakımcının yeniden deneyebileceği bir rapora dönüştürmek için. |
+| [Erişilebilirliği incele](skills/erisilebilirlik-incele/SKILL.md) | Klavyeyle gezinme, odak ve form geri bildirimi gibi sorunları kullanıcı etkisiyle birlikte raporlamak için. |
+| [Toplantı notlarını düzenle](skills/toplanti-notu-duzenle/SKILL.md) | Görüşme notlarından kararları, açık konuları ve takip işlerini çıkarmak için. |
+| [Değişiklik inceleme](skills/degisiklik-inceleme/SKILL.md) | Kod farklarında somut hataları, gerilemeleri ve eksik doğrulamayı bulmak için. |
+| [Codex orkestrasyonu](skills/codex-orkestrasyon/SKILL.md) | Birden çok kodlama ajanına dosya kapsamı vermek ve birleşik sonucu doğrulamak için. |
 
-Read the relevant `SKILL.md` before copying its folder into your assistant’s skill directory. The orchestration skill is a portable adaptation of a local workflow.
+**Codex’e ekleme.** Tablodan istediğin dildeki beceriyi seç ve `SKILL.md` dosyasını içeren klasörün tamamını kişisel beceri dizinine kopyala. Birçok yerel kurulumda bu dizin `~/.codex/skills` yolundadır. Örneğin `skills/hata-raporu-hazirla/` klasörünü kopyaladıktan sonra bir isteğe `$hata-raporu-hazirla` ile başlayabilirsin.
+
+> `$hata-raporu-hazirla` Bu notlardan GitHub için bir hata raporu hazırla. Beklenen ve gözlenen davranışı yaz, doğrulayamadığın ayrıntıları işaretle.
+
+## English
+
+Six standalone skills for coding assistants and everyday workflows. Every skill is available in English and Turkish.
+
+| Skill | When to use it |
+| --- | --- |
+| [Verify project setup](skills-en/verify-project-setup/SKILL.md) | Follow a project's setup guide from a clean state and check that a first-time user can complete a real task. |
+| [Write a bug report](skills-en/write-bug-report/SKILL.md) | Turn rough notes and error output into a report a maintainer can act on. |
+| [Review accessibility](skills-en/review-accessibility/SKILL.md) | Find keyboard, focus, and form feedback barriers and explain their impact. |
+| [Organize meeting notes](skills-en/organize-meeting-notes/SKILL.md) | Extract decisions, open questions, and follow-up actions from notes or a transcript. |
+| [Review code changes](skills-en/review-code-changes/SKILL.md) | Find concrete defects, regressions, and verification gaps in a diff. |
+| [Coordinate Codex agents](skills-en/coordinate-codex-agents/SKILL.md) | Assign file ownership across coding agents and verify the combined changes. |
+
+**Add to Codex.** Pick a skill in your preferred language and copy its entire folder, including `SKILL.md`, into your personal skills directory. On many local installations the directory is `~/.codex/skills`. For example, copy `skills-en/write-bug-report/` and then start a request with `$write-bug-report`.
+
+> `$write-bug-report` Turn these notes into a GitHub issue draft. Include expected and observed behavior and flag anything you couldn't verify.
