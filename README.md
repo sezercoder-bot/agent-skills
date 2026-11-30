@@ -4,10 +4,13 @@
 
 ## Türkçe
 
-Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabilen altı beceri. Her becerinin Türkçe ve İngilizce sürümü var.
+Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabilen dokuz beceri. Her becerinin Türkçe ve İngilizce sürümü var.
 
 | Beceri | Ne zaman kullanılır? |
 | --- | --- |
+| [CSV verisini kontrol et](skills/csv-verisini-kontrol-et/SKILL.md) | Bir CSV dosyasında şema, zorunlu alan, benzersiz anahtar ve tarih tutarlılığı sorunlarını bul |
+| [Test senaryosu tasarla](skills/test-senaryosu-tasarla/SKILL.md) | Bir özellik tarifinden yürütülebilir, beklenen sonucu açık test senaryoları çıkar |
+| [Sürüm notu hazırla](skills/surum-notu-hazirla/SKILL.md) | Bir sürümün PR listesinden veya Git farkından, kullanıcıya dönük değişiklikleri ve gerekli geçiş adımlarını çıkar |
 | [Kurulumu doğrula](skills/kurulum-dogrula/SKILL.md) | Bir projenin README yönergelerini temiz bir ortamda izleyip ilk kullanımın gerçekten çalıştığını görmek için. |
 | [Hata raporu hazırla](skills/hata-raporu-hazirla/SKILL.md) | Dağınık notları ve hata çıktılarını, bakımcının yeniden deneyebileceği bir rapora dönüştürmek için. |
 | [Erişilebilirliği incele](skills/erisilebilirlik-incele/SKILL.md) | Klavyeyle gezinme, odak ve form geri bildirimi gibi sorunları kullanıcı etkisiyle birlikte raporlamak için. |
@@ -21,10 +24,13 @@ Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabil
 
 ## English
 
-Six standalone skills for coding assistants and everyday workflows. Every skill is available in English and Turkish.
+Nine standalone skills for coding assistants and everyday workflows. Every skill is available in English and Turkish.
 
 | Skill | When to use it |
 | --- | --- |
+| [Check CSV data](skills-en/check-csv-data/SKILL.md) | Find CSV schema, required field, unique key, and date consistency issues |
+| [Design test scenarios](skills-en/design-test-scenarios/SKILL.md) | Turn a feature description into executable test scenarios with explicit expected results and clear acceptance criteria |
+| [Draft release notes](skills-en/draft-release-notes/SKILL.md) | Turn a release's pull requests or Git diff into user-facing changes and migration instructions |
 | [Verify project setup](skills-en/verify-project-setup/SKILL.md) | Follow a project's setup guide from a clean state and check that a first-time user can complete a real task. |
 | [Write a bug report](skills-en/write-bug-report/SKILL.md) | Turn rough notes and error output into a report a maintainer can act on. |
 | [Review accessibility](skills-en/review-accessibility/SKILL.md) | Find keyboard, focus, and form feedback barriers and explain their impact. |
