@@ -4,7 +4,7 @@
 
 ## Türkçe
 
-Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabilen dokuz beceri. Her becerinin Türkçe ve İngilizce sürümü var.
+Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabilen on iki beceri. Her becerinin Türkçe ve İngilizce sürümü var.
 
 | Beceri | Ne zaman kullanılır? |
 | --- | --- |
@@ -17,6 +17,9 @@ Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabil
 | [Toplantı notlarını düzenle](skills/toplanti-notu-duzenle/SKILL.md) | Görüşme notlarından kararları, açık konuları ve takip işlerini çıkarmak için. |
 | [Değişiklik inceleme](skills/degisiklik-inceleme/SKILL.md) | Kod farklarında somut hataları, gerilemeleri ve eksik doğrulamayı bulmak için. |
 | [Codex orkestrasyonu](skills/codex-orkestrasyon/SKILL.md) | Birden çok kodlama ajanına dosya kapsamı vermek ve birleşik sonucu doğrulamak için. |
+| [Yerel modelleri karşılaştır](skills/yerel-model-karsilastir/SKILL.md) | Yerel modellerin yanıt kalitesini ve gecikmesini aynı görevlerle ölç. |
+| [CI hatasını incele](skills/ci-hatasi-incele/SKILL.md) | Başarısız CI işindeki ilk hatayı bul ve düzeltmeyi aynı komutla sına. |
+| [Veri geçişini planla](skills/veri-gecisini-planla/SKILL.md) | Şema değişikliğinde eski verilerin uyumluluğunu, doğrulamayı ve geri dönüşü planla. |
 
 **Codex’e ekleme.** Tablodan istediğin dildeki beceriyi seç ve `SKILL.md` dosyasını içeren klasörün tamamını kişisel beceri dizinine kopyala. Birçok yerel kurulumda bu dizin `~/.codex/skills` yolundadır. Örneğin `skills/hata-raporu-hazirla/` klasörünü kopyaladıktan sonra bir isteğe `$hata-raporu-hazirla` ile başlayabilirsin.
 
@@ -24,7 +27,7 @@ Kodlama asistanlarına ve günlük iş akışlarına yönelik, tek tek kurulabil
 
 ## English
 
-Nine standalone skills for coding assistants and everyday workflows. Every skill is available in English and Turkish.
+Twelve standalone skills for coding assistants and everyday workflows. Every skill is available in English and Turkish.
 
 | Skill | When to use it |
 | --- | --- |
@@ -37,6 +40,9 @@ Nine standalone skills for coding assistants and everyday workflows. Every skill
 | [Organize meeting notes](skills-en/organize-meeting-notes/SKILL.md) | Extract decisions, open questions, and follow-up actions from notes or a transcript. |
 | [Review code changes](skills-en/review-code-changes/SKILL.md) | Find concrete defects, regressions, and verification gaps in a diff. |
 | [Coordinate Codex agents](skills-en/coordinate-codex-agents/SKILL.md) | Assign file ownership across coding agents and verify the combined changes. |
+| [Compare local models](skills-en/compare-local-models/SKILL.md) | Measure local model accuracy and latency on identical tasks. |
+| [Triage a CI failure](skills-en/triage-ci-failure/SKILL.md) | Find the first failure in a CI job and verify the fix with the original command. |
+| [Plan a data migration](skills-en/plan-data-migration/SKILL.md) | Plan schema changes with backward compatibility checks and recovery steps. |
 
 **Add to Codex.** Pick a skill in your preferred language and copy its entire folder, including `SKILL.md`, into your personal skills directory. On many local installations the directory is `~/.codex/skills`. For example, copy `skills-en/write-bug-report/` and then start a request with `$write-bug-report`.
 
