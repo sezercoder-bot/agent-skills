@@ -47,3 +47,15 @@ Twelve standalone skills for coding assistants and everyday workflows. Every ski
 **Add to Codex.** Pick a skill in your preferred language and copy its entire folder, including `SKILL.md`, into your personal skills directory. On many local installations the directory is `~/.codex/skills`. For example, copy `skills-en/write-bug-report/` and then start a request with `$write-bug-report`.
 
 > `$write-bug-report` Turn these notes into a GitHub issue draft. Include expected and observed behavior and flag anything you couldn't verify.
+
+## İki dilli dizin / Bilingual catalog
+
+~~~sh
+node catalog.mjs erişilebilirlik
+node catalog.mjs data migration
+node --test catalog.test.mjs
+~~~
+
+Arama iki dildeki adları, açıklamaları ve dosya yollarını birlikte döndürür. Türkçe karakterleri sadeleştirerek de arayabilirsin. Yeni çeviri çiftini `pairs.json` dosyasına ekle.
+
+Run from the repository root with Node.js 20+. Without a search term the CLI emits the full index. It checks directory coverage, unique pairs and the repository's one-line name and description fields without executing any skill. It is a convention check for this catalog.

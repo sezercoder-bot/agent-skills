@@ -1,0 +1,14 @@
+{
+  "csv-verisini-kontrol-et": "check-csv-data",
+  "test-senaryosu-tasarla": "design-test-scenarios",
+  "surum-notu-hazirla": "draft-release-notes",
+  "kurulum-dogrula": "verify-project-setup",
+  "hata-raporu-hazirla": "write-bug-report",
+  "erisilebilirlik-incele": "review-accessibility",
+  "toplanti-notu-duzenle": "organize-meeting-notes",
+  "degisiklik-inceleme": "review-code-changes",
+  "codex-orkestrasyon": "coordinate-codex-agents",
+  "yerel-model-karsilastir": "compare-local-models",
+  "ci-hatasi-incele": "triage-ci-failure",
+  "veri-gecisini-planla": "plan-data-migration"
+}
